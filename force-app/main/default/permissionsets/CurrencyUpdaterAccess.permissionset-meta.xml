@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Grants the CurrencyUpdater OAuth principal and API currency management access.</description>
+    <label>Currency Updater Access</label>
+    <externalCredentialPrincipalAccesses>
+        <enabled>true</enabled>
+        <externalCredentialPrincipal>SalesforceOrgAPIAuth-OrgApiPrincipal</externalCredentialPrincipal>
+    </externalCredentialPrincipalAccesses>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ApiEnabled</name>
+    </userPermissions>
+</PermissionSet>
