@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalAuthIdentityProvider xmlns="http://soap.sforce.com/2006/04/metadata">
+    <authenticationFlow>ClientCredentials</authenticationFlow>
+    <authenticationProtocol>OAuth</authenticationProtocol>
+    <description>OAuth client credentials for Salesforce Org REST API callouts.</description>
+    <externalAuthIdentityProviderParameters>
+        <parameterName>TokenUrl</parameterName>
+        <parameterType>TokenUrl</parameterType>
+        <parameterValue>https://orgfarm-8f1cb183f2-dev-ed.develop.my.salesforce.com/services/oauth2/token</parameterValue>
+    </externalAuthIdentityProviderParameters>
+    <label>Salesforce Org OAuth</label>
+</ExternalAuthIdentityProvider>
